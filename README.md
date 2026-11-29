@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Software Engineering Student
+  Software Engineering Student · Web, Mobile & Database Developer
 </p>
 
 <p align="center">
@@ -17,17 +17,40 @@
 ### 👨‍💻 About Me
 
 - 🎓 Software Engineering student at Universidad Católica del Uruguay.
-- 🧠 Currently learning web development, mobile development, and databases.
-- 🔧 Enjoy building practical projects and learning new technologies.
+- 🌐 **Web development:** full-stack apps with Angular and TypeScript on the front end, and REST APIs with Node.js and Fastify on the back end.
+- 📱 **Mobile development:** cross-platform apps built with Ionic and Angular.
+- 🗄️ **Databases:** relational design, modeling and SQL with PostgreSQL, deployed with Docker.
+- 🔧 I enjoy building practical projects and learning new technologies.
 
 <br>
 
 ### 🛠️ Languages and Tools
 
+**Languages**
+
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img width="450" src="https://skillicons.dev/icons?i=windows,linux,py,java,cs,ts,html,css,angular,docker,rider,vscode" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=py,java,cs,ts,js,html,css" />
+</p>
+
+**Web & Mobile**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,nodejs" />
+  <br>
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Ionic" />
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
+</p>
+
+**Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres" />
+</p>
+
+**DevOps & Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,windows,vscode,rider" />
 </p>
 
 <hr style="width:100%; height:2px; background-color:#444; border:none;" />
@@ -35,11 +58,9 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aristov983&show_icons=true&theme=dark&locale=en&layout=compact" />
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=aristov983&show_icons=true&theme=dark&locale=en" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aristov983&show_icons=true&theme=dark&locale=en" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=aristov983&theme=dark&locale=en&layout=compact" />
 </p>
-
-<br clear="both" />
 
 <hr style="width:100%; height:2px; background-color:#444; border:none;" />
 
