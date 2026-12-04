@@ -11,6 +11,10 @@
     <img src="https://img.shields.io/badge/Universidad%20Católica%20del%20Uruguay-003366?style=for-the-badge" alt="UCU" />
   </a>
 </p>
+<p align="center">
+  <a href="https://aristov.cv" target="_blank">
+    <img src="https://img.shields.io/badge/Visit%20my%20portfolio-111111?style=for-the-badge" alt="portfolio" />
+</p>
 
 ---
 
